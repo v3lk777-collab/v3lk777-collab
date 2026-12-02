@@ -42,5 +42,5 @@
 <p align="left">
   <strong>Discord:</strong> <code>rememberwhoami</code> 
   &nbsp;&bull;&nbsp;
-  <span>Feel free to text me ヾ(≧▽≦*)o</span>
+  <span>Feel free to text me q(≧▽≦q)</span>
 </p>
