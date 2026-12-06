@@ -1,6 +1,6 @@
 <div align="left">
 
-  # Hi, my name is Mohammed or as I prefer (V3LK)
+  # Hi, my name is Mohammed or as I prefer V3LK
 
 </div>
 
